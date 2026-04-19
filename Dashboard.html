@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CRPF Tender Evaluation Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing:border-box }
+    body { margin:0; font-family:'Segoe UI',Arial,sans-serif;
+            background:#f0f4fa; color:#1a1a2e }
+    .topbar { background:#1a3c6e; color:#fff; padding:14px 32px;
+               display:flex; align-items:center; justify-content:space-between }
+    .topbar h1 { margin:0; font-size:1.2em; font-weight:700 }
+    .topbar .meta { font-size:0.82em; opacity:0.75 }
+    .wrap { max-width:1080px; margin:0 auto; padding:28px 20px }
+    h2 { color:#1a3c6e; margin:28px 0 14px }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px }
+    a.btn { display:inline-block; background:#1a3c6e; color:#fff; padding:8px 18px;
+             border-radius:6px; text-decoration:none; font-size:0.88em; margin-top:4px }
+    a.btn:hover { background:#2e5fa3 }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <h1>📋 CRPF Tender Evaluation Dashboard</h1>
+  <span class="meta">Generated 18 April 2026, 22:52 UTC</span>
+</div>
+
+<div class="wrap">
+
+  <h2>Pipeline Summary</h2>
+  
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:28px">
+      
+    <div style="background:#fff;border-radius:8px;padding:20px 24px;
+                box-shadow:0 1px 4px rgba(0,0,0,.1);flex:1;min-width:160px">
+      <div style="font-size:2em;font-weight:700;color:#1a3c6e">9</div>
+      <div style="font-size:0.95em;font-weight:600;color:#333;margin-top:4px">Total Bidders</div>
+      <div style="font-size:0.8em;color:#888;margin-top:2px">evaluated</div>
+    </div>
+      
+    <div style="background:#fff;border-radius:8px;padding:20px 24px;
+                box-shadow:0 1px 4px rgba(0,0,0,.1);flex:1;min-width:160px">
+      <div style="font-size:2em;font-weight:700;color:#155724">0</div>
+      <div style="font-size:0.95em;font-weight:600;color:#333;margin-top:4px">Eligible</div>
+      <div style="font-size:0.8em;color:#888;margin-top:2px">all criteria met</div>
+    </div>
+      
+    <div style="background:#fff;border-radius:8px;padding:20px 24px;
+                box-shadow:0 1px 4px rgba(0,0,0,.1);flex:1;min-width:160px">
+      <div style="font-size:2em;font-weight:700;color:#721c24">1</div>
+      <div style="font-size:0.95em;font-weight:600;color:#333;margin-top:4px">Not Eligible</div>
+      <div style="font-size:0.8em;color:#888;margin-top:2px">hard fail</div>
+    </div>
+      
+    <div style="background:#fff;border-radius:8px;padding:20px 24px;
+                box-shadow:0 1px 4px rgba(0,0,0,.1);flex:1;min-width:160px">
+      <div style="font-size:2em;font-weight:700;color:#856404">8</div>
+      <div style="font-size:0.95em;font-weight:600;color:#333;margin-top:4px">Needs Review</div>
+      <div style="font-size:0.8em;color:#888;margin-top:2px">officer action</div>
+    </div>
+    </div>
+
+  
+        <div style="background:#fff;border-radius:8px;padding:20px 24px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);margin-bottom:28px">
+          <h3 style="margin:0 0 16px;color:#1a3c6e">OCR Confidence Distribution
+            <span style="font-size:0.7em;font-weight:400;color:#888"> (925 text blocks)</span>
+          </h3>
+          
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:0.83em;margin-bottom:3px">
+        <span>High confidence (≥90%)</span><span style="color:#28a745;font-weight:600">18%</span>
+      </div>
+      <div style="background:#eee;border-radius:4px;height:10px">
+        <div style="width:18.37837837837838%;background:#28a745;border-radius:4px;height:10px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:0.83em;margin-bottom:3px">
+        <span>Medium confidence (70–89%)</span><span style="color:#fd7e14;font-weight:600">17%</span>
+      </div>
+      <div style="background:#eee;border-radius:4px;height:10px">
+        <div style="width:17.405405405405407%;background:#fd7e14;border-radius:4px;height:10px"></div>
+      </div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:0.83em;margin-bottom:3px">
+        <span>Low confidence (<70%)</span><span style="color:#dc3545;font-weight:600">64%</span>
+      </div>
+      <div style="background:#eee;border-radius:4px;height:10px">
+        <div style="width:64.21621621621621%;background:#dc3545;border-radius:4px;height:10px"></div>
+      </div>
+    </div>
+        </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <h2 style="margin-bottom:14px">Bidder Evaluations</h2>
+    <a class="btn" href="data:text/csv;base64,QmlkZGVyLE92ZXJhbGwgVmVyZGljdCxDcml0ZXJpb24gSUQsQ3JpdGVyaW9uLE1hbmRhdG9yeSxWZXJkaWN0LENvbmZpZGVuY2UsRXh0cmFjdGVkIFZhbHVlLFRocmVzaG9sZCxSZWFzb25pbmcsUmV2aWV3IFJlYXNvbgpTRSBDb21wYW55IEthbWUgQmhhcnN0IFB2dC4gTHRkLiBDb25zdHJ1Y3Rpb24gOiB8IEdTVDogTzdBQUJDUklaSTRGSVpYIHwg4oCYQ1c6IDIzNDU2IFU0MzIwMDAxMjAxMDA3QzEgUGFwbXRucmVkIEFkZHJlbXMgNyBBcmVhIEd1cnVwcmVtIDIyMjAxNSBQbGF0IFBkdXN0aXJhbCBQaGFzZWQgMSxGQUlMLEMxLEFubnVhbCBUdXJub3ZlciDiiaUg4oK5NSBDcixUcnVlLFBBU1MsMC45NSzigrkzMTguNjAgQ3IgKGF2ZyBvZiAzIHllYXJzKSziiaUg4oK5NS4wMCBDci95ZWFyLEF2ZXJhZ2UgdHVybm92ZXIg4oK5MzE4LjYwIENyIG1lZXRzIHRoZSDigrk1LjAwIENyIHJlcXVpcmVtZW50LiwKU0UgQ29tcGFueSBLYW1lIEJoYXJzdCBQdnQuIEx0ZC4gQ29uc3RydWN0aW9uIDogfCBHU1Q6IE83QUFCQ1JJWkk0RklaWCB8IOKAmENXOiAyMzQ1NiBVNDMyMDAwMTIwMTAwN0MxIFBhcG10bnJlZCBBZGRyZW1zIDcgQXJlYSBHdXJ1cHJlbSAyMjIwMTUgUGxhdCBQZHVzdGlyYWwgUGhhc2VkIDEsRkFJTCxDMixHU1QgUmVnaXN0cmF0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDEuMCxOT1QgRk9VTkQsVmFsaWQgMTUtY2hhciBHU1RJTiByZXF1aXJlZCxObyB2YWxpZCBHU1RJTiBwYXR0ZXJuIGZvdW5kIGluIHN1Ym1pc3Npb24uLEdTVElOIG1pc3Npbmcgb3IgaWxsZWdpYmxlIOKAlCByZXF1ZXN0IEdTVCByZWdpc3RyYXRpb24gY2VydGlmaWNhdGUuClNFIENvbXBhbnkgS2FtZSBCaGFyc3QgUHZ0LiBMdGQuIENvbnN0cnVjdGlvbiA6IHwgR1NUOiBPN0FBQkNSSVpJNEZJWlggfCDigJhDVzogMjM0NTYgVTQzMjAwMDEyMDEwMDdDMSBQYXBtdG5yZWQgQWRkcmVtcyA3IEFyZWEgR3VydXByZW0gMjIyMDE1IFBsYXQgUGR1c3RpcmFsIFBoYXNlZCAxLEZBSUwsQzMsSVNPIDkwMDEgQ2VydGlmaWNhdGlvbixUcnVlLE5FRURTX1JFVklFVywxLjAsTk9UIEZPVU5ELElTTyA5MDAxIGNlcnRpZmljYXRpb24gcmVxdWlyZWQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiBub3QgZm91bmQgaW4gc3VibWlzc2lvbi4sSVNPIGNlcnRpZmljYXRlIG1pc3Npbmcg4oCUIHJlcXVlc3Qgb3JpZ2luYWwgY2VydGlmaWNhdGUuClNFIENvbXBhbnkgS2FtZSBCaGFyc3QgUHZ0LiBMdGQuIENvbnN0cnVjdGlvbiA6IHwgR1NUOiBPN0FBQkNSSVpJNEZJWlggfCDigJhDVzogMjM0NTYgVTQzMjAwMDEyMDEwMDdDMSBQYXBtdG5yZWQgQWRkcmVtcyA3IEFyZWEgR3VydXByZW0gMjIyMDE1IFBsYXQgUGR1c3RpcmFsIFBoYXNlZCAxLEZBSUwsQzQs4omlIDMgU2ltaWxhciBQcm9qZWN0cyAobGFzdCA1IHlycyksVHJ1ZSxGQUlMLDAuOSwyIHByb2plY3QocykgZm91bmQs4omlIDMgc2ltaWxhciBwcm9qZWN0cyBpbiBsYXN0IDUgeWVhcnMsT25seSAyIHByb2plY3QocykgZm91bmQ7IDMgcmVxdWlyZWQuLApERVRBSUxTOiBCSURERVIsTkVFRFNfUkVWSUVXLEMxLEFubnVhbCBUdXJub3ZlciDiiaUg4oK5NSBDcixUcnVlLFBBU1MsMC45NCzigrk0MC4wNyBDciAoYXZnIG9mIDMgeWVhcnMpLOKJpSDigrk1LjAwIENyL3llYXIsQXZlcmFnZSB0dXJub3ZlciDigrk0MC4wNyBDciBtZWV0cyB0aGUg4oK5NS4wMCBDciByZXF1aXJlbWVudC4sCkRFVEFJTFM6IEJJRERFUixORUVEU19SRVZJRVcsQzIsR1NUIFJlZ2lzdHJhdGlvbixUcnVlLE5FRURTX1JFVklFVywwLjc1LE5PVCBGT1VORCxWYWxpZCAxNS1jaGFyIEdTVElOIHJlcXVpcmVkLE5vIHZhbGlkIEdTVElOIHBhdHRlcm4gZm91bmQgaW4gc3VibWlzc2lvbi4sR1NUSU4gbWlzc2luZyBvciBpbGxlZ2libGUg4oCUIHJlcXVlc3QgR1NUIHJlZ2lzdHJhdGlvbiBjZXJ0aWZpY2F0ZS4KREVUQUlMUzogQklEREVSLE5FRURTX1JFVklFVyxDMyxJU08gOTAwMSBDZXJ0aWZpY2F0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDEuMCxOT1QgRk9VTkQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiByZXF1aXJlZCxJU08gOTAwMSBjZXJ0aWZpY2F0aW9uIG5vdCBmb3VuZCBpbiBzdWJtaXNzaW9uLixJU08gY2VydGlmaWNhdGUgbWlzc2luZyDigJQgcmVxdWVzdCBvcmlnaW5hbCBjZXJ0aWZpY2F0ZS4KREVUQUlMUzogQklEREVSLE5FRURTX1JFVklFVyxDNCziiaUgMyBTaW1pbGFyIFByb2plY3RzIChsYXN0IDUgeXJzKSxUcnVlLE5FRURTX1JFVklFVywwLjksMCBwcm9qZWN0KHMpIGZvdW5kLOKJpSAzIHNpbWlsYXIgcHJvamVjdHMgaW4gbGFzdCA1IHllYXJzLE5vIHByb2plY3QgZXhwZXJpZW5jZSByZWNvcmRzIGZvdW5kIGluIHN1Ym1pc3Npb24uLFByb2plY3QgbGlzdCBtaXNzaW5nIOKAlCByZXF1ZXN0IGV4cGVyaWVuY2UgY2VydGlmaWNhdGVzLgpVbmtub3duIEJpZGRlcixORUVEU19SRVZJRVcsQzEsQW5udWFsIFR1cm5vdmVyIOKJpSDigrk1IENyLFRydWUsTkVFRFNfUkVWSUVXLDAuMCxOT1QgRk9VTkQs4omlIOKCuTUuMDAgQ3IveWVhcixObyB0dXJub3ZlciBmaWd1cmVzIGNvdWxkIGJlIGV4dHJhY3RlZCBmcm9tIHRoZSBzdWJtaXNzaW9uLixUdXJub3ZlciBkYXRhIG1pc3Npbmcg4oCUIHJlcXVlc3QgcmUtc3VibWlzc2lvbiBvciBtYW51YWwgdmVyaWZpY2F0aW9uLgpVbmtub3duIEJpZGRlcixORUVEU19SRVZJRVcsQzIsR1NUIFJlZ2lzdHJhdGlvbixUcnVlLE5FRURTX1JFVklFVywxLjAsTk9UIEZPVU5ELFZhbGlkIDE1LWNoYXIgR1NUSU4gcmVxdWlyZWQsTm8gdmFsaWQgR1NUSU4gcGF0dGVybiBmb3VuZCBpbiBzdWJtaXNzaW9uLixHU1RJTiBtaXNzaW5nIG9yIGlsbGVnaWJsZSDigJQgcmVxdWVzdCBHU1QgcmVnaXN0cmF0aW9uIGNlcnRpZmljYXRlLgpVbmtub3duIEJpZGRlcixORUVEU19SRVZJRVcsQzMsSVNPIDkwMDEgQ2VydGlmaWNhdGlvbixUcnVlLE5FRURTX1JFVklFVywxLjAsTk9UIEZPVU5ELElTTyA5MDAxIGNlcnRpZmljYXRpb24gcmVxdWlyZWQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiBub3QgZm91bmQgaW4gc3VibWlzc2lvbi4sSVNPIGNlcnRpZmljYXRlIG1pc3Npbmcg4oCUIHJlcXVlc3Qgb3JpZ2luYWwgY2VydGlmaWNhdGUuClVua25vd24gQmlkZGVyLE5FRURTX1JFVklFVyxDNCziiaUgMyBTaW1pbGFyIFByb2plY3RzIChsYXN0IDUgeXJzKSxUcnVlLE5FRURTX1JFVklFVywwLjksMCBwcm9qZWN0KHMpIGZvdW5kLOKJpSAzIHNpbWlsYXIgcHJvamVjdHMgaW4gbGFzdCA1IHllYXJzLE5vIHByb2plY3QgZXhwZXJpZW5jZSByZWNvcmRzIGZvdW5kIGluIHN1Ym1pc3Npb24uLFByb2plY3QgbGlzdCBtaXNzaW5nIOKAlCByZXF1ZXN0IGV4cGVyaWVuY2UgY2VydGlmaWNhdGVzLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMSxBbm51YWwgVHVybm92ZXIg4omlIOKCuTUgQ3IsVHJ1ZSxORUVEU19SRVZJRVcsMC4wLE5PVCBGT1VORCziiaUg4oK5NS4wMCBDci95ZWFyLE5vIHR1cm5vdmVyIGZpZ3VyZXMgY291bGQgYmUgZXh0cmFjdGVkIGZyb20gdGhlIHN1Ym1pc3Npb24uLFR1cm5vdmVyIGRhdGEgbWlzc2luZyDigJQgcmVxdWVzdCByZS1zdWJtaXNzaW9uIG9yIG1hbnVhbCB2ZXJpZmljYXRpb24uClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMyLEdTVCBSZWdpc3RyYXRpb24sVHJ1ZSxORUVEU19SRVZJRVcsMC42LE5PVCBGT1VORCxWYWxpZCAxNS1jaGFyIEdTVElOIHJlcXVpcmVkLE5vIHZhbGlkIEdTVElOIHBhdHRlcm4gZm91bmQgaW4gc3VibWlzc2lvbi4sR1NUSU4gbWlzc2luZyBvciBpbGxlZ2libGUg4oCUIHJlcXVlc3QgR1NUIHJlZ2lzdHJhdGlvbiBjZXJ0aWZpY2F0ZS4KUmVvdmFycm1lbnQgaSxORUVEU19SRVZJRVcsQzMsSVNPIDkwMDEgQ2VydGlmaWNhdGlvbixUcnVlLE5FRURTX1JFVklFVywwLjcxLE5PVCBGT1VORCxJU08gOTAwMSBjZXJ0aWZpY2F0aW9uIHJlcXVpcmVkLElTTyA5MDAxIGNlcnRpZmljYXRpb24gbm90IGZvdW5kIGluIHN1Ym1pc3Npb24uLElTTyBjZXJ0aWZpY2F0ZSBtaXNzaW5nIOKAlCByZXF1ZXN0IG9yaWdpbmFsIGNlcnRpZmljYXRlLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDNCziiaUgMyBTaW1pbGFyIFByb2plY3RzIChsYXN0IDUgeXJzKSxUcnVlLE5FRURTX1JFVklFVywwLjksMCBwcm9qZWN0KHMpIGZvdW5kLOKJpSAzIHNpbWlsYXIgcHJvamVjdHMgaW4gbGFzdCA1IHllYXJzLE5vIHByb2plY3QgZXhwZXJpZW5jZSByZWNvcmRzIGZvdW5kIGluIHN1Ym1pc3Npb24uLFByb2plY3QgbGlzdCBtaXNzaW5nIOKAlCByZXF1ZXN0IGV4cGVyaWVuY2UgY2VydGlmaWNhdGVzLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMSxBbm51YWwgVHVybm92ZXIg4omlIOKCuTUgQ3IsVHJ1ZSxQQVNTLDAuOTMs4oK5MjQuNjAgQ3IgKGF2ZyBvZiA0IHllYXJzKSziiaUg4oK5NS4wMCBDci95ZWFyLEF2ZXJhZ2UgdHVybm92ZXIg4oK5MjQuNjAgQ3IgbWVldHMgdGhlIOKCuTUuMDAgQ3IgcmVxdWlyZW1lbnQuLApSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMixHU1QgUmVnaXN0cmF0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzYsTk9UIEZPVU5ELFZhbGlkIDE1LWNoYXIgR1NUSU4gcmVxdWlyZWQsTm8gdmFsaWQgR1NUSU4gcGF0dGVybiBmb3VuZCBpbiBzdWJtaXNzaW9uLixHU1RJTiBtaXNzaW5nIG9yIGlsbGVnaWJsZSDigJQgcmVxdWVzdCBHU1QgcmVnaXN0cmF0aW9uIGNlcnRpZmljYXRlLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMyxJU08gOTAwMSBDZXJ0aWZpY2F0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzEsTk9UIEZPVU5ELElTTyA5MDAxIGNlcnRpZmljYXRpb24gcmVxdWlyZWQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiBub3QgZm91bmQgaW4gc3VibWlzc2lvbi4sSVNPIGNlcnRpZmljYXRlIG1pc3Npbmcg4oCUIHJlcXVlc3Qgb3JpZ2luYWwgY2VydGlmaWNhdGUuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEM0LOKJpSAzIFNpbWlsYXIgUHJvamVjdHMgKGxhc3QgNSB5cnMpLFRydWUsTkVFRFNfUkVWSUVXLDAuOSwwIHByb2plY3QocykgZm91bmQs4omlIDMgc2ltaWxhciBwcm9qZWN0cyBpbiBsYXN0IDUgeWVhcnMsTm8gcHJvamVjdCBleHBlcmllbmNlIHJlY29yZHMgZm91bmQgaW4gc3VibWlzc2lvbi4sUHJvamVjdCBsaXN0IG1pc3Npbmcg4oCUIHJlcXVlc3QgZXhwZXJpZW5jZSBjZXJ0aWZpY2F0ZXMuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMxLEFubnVhbCBUdXJub3ZlciDiiaUg4oK5NSBDcixUcnVlLFBBU1MsMC45Myzigrk3LjgwIENyIChhdmcgb2YgMyB5ZWFycyks4omlIOKCuTUuMDAgQ3IveWVhcixBdmVyYWdlIHR1cm5vdmVyIOKCuTcuODAgQ3IgbWVldHMgdGhlIOKCuTUuMDAgQ3IgcmVxdWlyZW1lbnQuLApSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMixHU1QgUmVnaXN0cmF0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzUsTk9UIEZPVU5ELFZhbGlkIDE1LWNoYXIgR1NUSU4gcmVxdWlyZWQsTm8gdmFsaWQgR1NUSU4gcGF0dGVybiBmb3VuZCBpbiBzdWJtaXNzaW9uLixHU1RJTiBtaXNzaW5nIG9yIGlsbGVnaWJsZSDigJQgcmVxdWVzdCBHU1QgcmVnaXN0cmF0aW9uIGNlcnRpZmljYXRlLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMyxJU08gOTAwMSBDZXJ0aWZpY2F0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzIsTk9UIEZPVU5ELElTTyA5MDAxIGNlcnRpZmljYXRpb24gcmVxdWlyZWQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiBub3QgZm91bmQgaW4gc3VibWlzc2lvbi4sSVNPIGNlcnRpZmljYXRlIG1pc3Npbmcg4oCUIHJlcXVlc3Qgb3JpZ2luYWwgY2VydGlmaWNhdGUuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEM0LOKJpSAzIFNpbWlsYXIgUHJvamVjdHMgKGxhc3QgNSB5cnMpLFRydWUsTkVFRFNfUkVWSUVXLDAuOSwwIHByb2plY3QocykgZm91bmQs4omlIDMgc2ltaWxhciBwcm9qZWN0cyBpbiBsYXN0IDUgeWVhcnMsTm8gcHJvamVjdCBleHBlcmllbmNlIHJlY29yZHMgZm91bmQgaW4gc3VibWlzc2lvbi4sUHJvamVjdCBsaXN0IG1pc3Npbmcg4oCUIHJlcXVlc3QgZXhwZXJpZW5jZSBjZXJ0aWZpY2F0ZXMuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMxLEFubnVhbCBUdXJub3ZlciDiiaUg4oK5NSBDcixUcnVlLFBBU1MsMC45MyzigrkyNC42MCBDciAoYXZnIG9mIDQgeWVhcnMpLOKJpSDigrk1LjAwIENyL3llYXIsQXZlcmFnZSB0dXJub3ZlciDigrkyNC42MCBDciBtZWV0cyB0aGUg4oK5NS4wMCBDciByZXF1aXJlbWVudC4sClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMyLEdTVCBSZWdpc3RyYXRpb24sVHJ1ZSxORUVEU19SRVZJRVcsMC42LE5PVCBGT1VORCxWYWxpZCAxNS1jaGFyIEdTVElOIHJlcXVpcmVkLE5vIHZhbGlkIEdTVElOIHBhdHRlcm4gZm91bmQgaW4gc3VibWlzc2lvbi4sR1NUSU4gbWlzc2luZyBvciBpbGxlZ2libGUg4oCUIHJlcXVlc3QgR1NUIHJlZ2lzdHJhdGlvbiBjZXJ0aWZpY2F0ZS4KUmVvdmFycm1lbnQgaSxORUVEU19SRVZJRVcsQzMsSVNPIDkwMDEgQ2VydGlmaWNhdGlvbixUcnVlLE5FRURTX1JFVklFVywwLjcxLE5PVCBGT1VORCxJU08gOTAwMSBjZXJ0aWZpY2F0aW9uIHJlcXVpcmVkLElTTyA5MDAxIGNlcnRpZmljYXRpb24gbm90IGZvdW5kIGluIHN1Ym1pc3Npb24uLElTTyBjZXJ0aWZpY2F0ZSBtaXNzaW5nIOKAlCByZXF1ZXN0IG9yaWdpbmFsIGNlcnRpZmljYXRlLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDNCziiaUgMyBTaW1pbGFyIFByb2plY3RzIChsYXN0IDUgeXJzKSxUcnVlLE5FRURTX1JFVklFVywwLjksMCBwcm9qZWN0KHMpIGZvdW5kLOKJpSAzIHNpbWlsYXIgcHJvamVjdHMgaW4gbGFzdCA1IHllYXJzLE5vIHByb2plY3QgZXhwZXJpZW5jZSByZWNvcmRzIGZvdW5kIGluIHN1Ym1pc3Npb24uLFByb2plY3QgbGlzdCBtaXNzaW5nIOKAlCByZXF1ZXN0IGV4cGVyaWVuY2UgY2VydGlmaWNhdGVzLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMSxBbm51YWwgVHVybm92ZXIg4omlIOKCuTUgQ3IsVHJ1ZSxQQVNTLDAuOTMs4oK5MjQuNjAgQ3IgKGF2ZyBvZiA0IHllYXJzKSziiaUg4oK5NS4wMCBDci95ZWFyLEF2ZXJhZ2UgdHVybm92ZXIg4oK5MjQuNjAgQ3IgbWVldHMgdGhlIOKCuTUuMDAgQ3IgcmVxdWlyZW1lbnQuLApSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMixHU1QgUmVnaXN0cmF0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzEsTk9UIEZPVU5ELFZhbGlkIDE1LWNoYXIgR1NUSU4gcmVxdWlyZWQsTm8gdmFsaWQgR1NUSU4gcGF0dGVybiBmb3VuZCBpbiBzdWJtaXNzaW9uLixHU1RJTiBtaXNzaW5nIG9yIGlsbGVnaWJsZSDigJQgcmVxdWVzdCBHU1QgcmVnaXN0cmF0aW9uIGNlcnRpZmljYXRlLgpSZW92YXJybWVudCBpLE5FRURTX1JFVklFVyxDMyxJU08gOTAwMSBDZXJ0aWZpY2F0aW9uLFRydWUsTkVFRFNfUkVWSUVXLDAuNzEsTk9UIEZPVU5ELElTTyA5MDAxIGNlcnRpZmljYXRpb24gcmVxdWlyZWQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiBub3QgZm91bmQgaW4gc3VibWlzc2lvbi4sSVNPIGNlcnRpZmljYXRlIG1pc3Npbmcg4oCUIHJlcXVlc3Qgb3JpZ2luYWwgY2VydGlmaWNhdGUuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEM0LOKJpSAzIFNpbWlsYXIgUHJvamVjdHMgKGxhc3QgNSB5cnMpLFRydWUsTkVFRFNfUkVWSUVXLDAuOSwwIHByb2plY3QocykgZm91bmQs4omlIDMgc2ltaWxhciBwcm9qZWN0cyBpbiBsYXN0IDUgeWVhcnMsTm8gcHJvamVjdCBleHBlcmllbmNlIHJlY29yZHMgZm91bmQgaW4gc3VibWlzc2lvbi4sUHJvamVjdCBsaXN0IG1pc3Npbmcg4oCUIHJlcXVlc3QgZXhwZXJpZW5jZSBjZXJ0aWZpY2F0ZXMuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMxLEFubnVhbCBUdXJub3ZlciDiiaUg4oK5NSBDcixUcnVlLFBBU1MsMC45MyzigrkyNC42MCBDciAoYXZnIG9mIDQgeWVhcnMpLOKJpSDigrk1LjAwIENyL3llYXIsQXZlcmFnZSB0dXJub3ZlciDigrkyNC42MCBDciBtZWV0cyB0aGUg4oK5NS4wMCBDciByZXF1aXJlbWVudC4sClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMyLEdTVCBSZWdpc3RyYXRpb24sVHJ1ZSxORUVEU19SRVZJRVcsMC43NSxOT1QgRk9VTkQsVmFsaWQgMTUtY2hhciBHU1RJTiByZXF1aXJlZCxObyB2YWxpZCBHU1RJTiBwYXR0ZXJuIGZvdW5kIGluIHN1Ym1pc3Npb24uLEdTVElOIG1pc3Npbmcgb3IgaWxsZWdpYmxlIOKAlCByZXF1ZXN0IEdTVCByZWdpc3RyYXRpb24gY2VydGlmaWNhdGUuClJlb3ZhcnJtZW50IGksTkVFRFNfUkVWSUVXLEMzLElTTyA5MDAxIENlcnRpZmljYXRpb24sVHJ1ZSxORUVEU19SRVZJRVcsMC43MSxOT1QgRk9VTkQsSVNPIDkwMDEgY2VydGlmaWNhdGlvbiByZXF1aXJlZCxJU08gOTAwMSBjZXJ0aWZpY2F0aW9uIG5vdCBmb3VuZCBpbiBzdWJtaXNzaW9uLixJU08gY2VydGlmaWNhdGUgbWlzc2luZyDigJQgcmVxdWVzdCBvcmlnaW5hbCBjZXJ0aWZpY2F0ZS4KUmVvdmFycm1lbnQgaSxORUVEU19SRVZJRVcsQzQs4omlIDMgU2ltaWxhciBQcm9qZWN0cyAobGFzdCA1IHlycyksVHJ1ZSxORUVEU19SRVZJRVcsMC45LDAgcHJvamVjdChzKSBmb3VuZCziiaUgMyBzaW1pbGFyIHByb2plY3RzIGluIGxhc3QgNSB5ZWFycyxObyBwcm9qZWN0IGV4cGVyaWVuY2UgcmVjb3JkcyBmb3VuZCBpbiBzdWJtaXNzaW9uLixQcm9qZWN0IGxpc3QgbWlzc2luZyDigJQgcmVxdWVzdCBleHBlcmllbmNlIGNlcnRpZmljYXRlcy4K"
+       download="tender_evaluation.csv">⬇ Export CSV</a>
+  </div>
+  <div class="grid">
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #721c24">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">SE Company Kame Bharst Pvt. Ltd. Construction : | GST: O7AABCRIZI4FIZX | ‘CW: 23456 U4320001201007C1 Papmtnred Addrems 7 Area Guruprem 222015 Plat Pdustiral Phased 1</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">Failed mandatory criterion/criteria: ≥ 3 Similar Projects (last 5 yrs).</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#f8d7da;color:#721c24;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">❌ FAIL</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹318.60 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): Only 2 project(s) found; 3 required." style="background:#f8d7da;color:#721c24;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">❌ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">DETAILS: BIDDER</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹40.07 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Unknown Bidder</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: Annual Turnover ≥ ₹</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: No turnover figures could be extracted from the submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ Turnover data missing — request re-submission or manual verification.; GSTIN missing or illegible — request GST registra</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: Annual Turnover ≥ ₹</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: No turnover figures could be extracted from the submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ Turnover data missing — request re-submission or manual verification.; GSTIN missing or illegible — request GST registra</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹24.60 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹7.80 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹24.60 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹24.60 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div>
+        <div style="background:#fff;border-radius:8px;padding:18px 20px;
+                    box-shadow:0 1px 4px rgba(0,0,0,.1);
+                    border-left:4px solid #856404">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="font-weight:700;font-size:1.05em">Reovarrment i</div>
+              <div style="font-size:0.83em;color:#666;margin-top:3px">All mandatory criteria met or pending review. Requires officer verification for: GST Registration, I</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <span style="background:#fff3cd;color:#856404;padding:3px 12px;border-radius:12px;font-weight:600;font-size:0.83em">⚠️ NEEDS_REVIEW</span>
+            </div>
+          </div>
+          <div style="margin-top:10px"><span title="Annual Turnover ≥ ₹5 Cr: Average turnover ₹24.60 Cr meets the ₹5.00 Cr requirement." style="background:#d4edda;color:#155724;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">✅ Annual Turnover ≥ </span><span title="GST Registration: No valid GSTIN pattern found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ GST Registration</span><span title="ISO 9001 Certification: ISO 9001 certification not found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ISO 9001 Certifica</span><span title="≥ 3 Similar Projects (last 5 yrs): No project experience records found in submission." style="background:#fff3cd;color:#856404;border-radius:10px;padding:2px 8px;font-size:0.75em;margin:2px;display:inline-block">⚠️ ≥ 3 Similar Projec</span></div>
+          <div style="color:#856404;font-size:0.8em;margin-top:6px">⚠ GSTIN missing or illegible — request GST registration certificate.; ISO certificate missing — request original certifica</div>
+        </div></div>
+
+  <p style="color:#888;font-size:0.82em;margin-top:40px;border-top:1px solid #ddd;padding-top:12px">
+    System-generated report — requires procurement officer sign-off.
+    All ⚠ NEEDS_REVIEW items must be manually verified before any decision is finalised.
+  </p>
+</div>
+
+</body>
+</html>
